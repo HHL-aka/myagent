@@ -1,6 +1,6 @@
 # autoscope - Development Guide
 
-源代码参考：https://github.com/HHL-aka/autoagent.git 
+**源代码链接**：https://github.com/HHL-aka/autoagent.git 
 
 
 
@@ -51,7 +51,7 @@ cd frontend && npm install && npm run dev
 
 
 
-效果展示
+**效果展示**
 
 ![image-20260309151546982]($%7Bimg%7D/image-20260309151546982.png)
 
