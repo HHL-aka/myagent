@@ -1,5 +1,9 @@
 # autoscope - Development Guide
 
+源代码参考：https://github.com/HHL-aka/autoagent.git 
+
+
+
 ## Build, Lint & Test Commands
 
 ### Installation
